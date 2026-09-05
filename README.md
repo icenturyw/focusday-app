@@ -3,8 +3,10 @@
 [![CI](https://github.com/icenturyw/focusday-app/actions/workflows/ci.yml/badge.svg)](https://github.com/icenturyw/focusday-app/actions/workflows/ci.yml)
 [![Expo](https://img.shields.io/badge/Expo-55-000020?logo=expo&logoColor=white)](https://expo.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Release](https://img.shields.io/github/v/release/icenturyw/focusday-app)](https://github.com/icenturyw/focusday-app/releases/latest)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[中文说明](./README.zh-CN.md)
+[????](./README.zh-CN.md)
 
 FocusDay is a local-first Pomodoro productivity app built with Expo and React Native.
 It combines daily task planning, task-bound focus sessions, review analytics, achievements, and date-range task scheduling in a single mobile experience.
@@ -158,3 +160,7 @@ Issues and pull requests are welcome. If you plan to make a significant change, 
 ## Status
 
 Active MVP development.
+
+## License
+
+MIT License. See [`LICENSE`](LICENSE).
