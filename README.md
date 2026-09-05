@@ -1,5 +1,9 @@
 # FocusDay
 
+[![CI](https://github.com/icenturyw/focusday-app/actions/workflows/ci.yml/badge.svg)](https://github.com/icenturyw/focusday-app/actions/workflows/ci.yml)
+[![Expo](https://img.shields.io/badge/Expo-55-000020?logo=expo&logoColor=white)](https://expo.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
 [中文说明](./README.zh-CN.md)
 
 FocusDay is a local-first Pomodoro productivity app built with Expo and React Native.
