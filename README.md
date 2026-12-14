@@ -6,7 +6,7 @@
 [![Release](https://img.shields.io/github/v/release/icenturyw/focusday-app)](https://github.com/icenturyw/focusday-app/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[????](./README.zh-CN.md)
+[中文说明](./README.zh-CN.md)
 
 FocusDay is a local-first Pomodoro productivity app built with Expo and React Native.
 It combines daily task planning, task-bound focus sessions, review analytics, achievements, and date-range task scheduling in a single mobile experience.
